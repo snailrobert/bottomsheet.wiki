@@ -1,0 +1,2 @@
+
+近日Flipboard开源了内部使用的控件 BottomSheet 。BottomSheet实现的效果是将一个View平滑的从底部弹起，我们可以将该功能用于对话框或菜单的弹出。
